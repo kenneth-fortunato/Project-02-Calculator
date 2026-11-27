@@ -1,6 +1,26 @@
 #include <stdio.h>
 #include <math.h>
 
+float addition(float num1, float num2) {
+    return num1 + num2;
+}
+
+float subtraction(float num1, float num2) {
+    return num1 - num2;
+}
+
+float multiplication(float num1, float num2) {
+    return num1 * num2;
+}
+
+float division(float num1, float num2) {
+    return num1 / num2;
+}
+
+float power(float num1, float num2) {
+    return pow(num1, num2);
+}
+
 int main() {
 
     printf("================Calculator================\n");
@@ -33,7 +53,7 @@ int main() {
 
     switch (operation) {  // Using switch statement to handle different operations (switch statement is more efficient than multiple if-else statements)
         case '+':
-            printf("Result: %.2f\n", addition (num1, num2));
+            printf("Result: %.2f\n", addition(num1, num2));
             break;
         
         case '-':
